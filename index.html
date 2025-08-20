@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Início - Live Maps</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Logo do Colégio" class="logo">
+    <img src="logo_eptec.jpg" alt="Logo do projeto EPTEC" class="logo">
+    <h1>Live Maps - conhecendo o meio ambiente</h1>
+    <nav class="main-nav">
+      <a href="index.html">Início</a>
+      <a href="ranking.html">Ranking e Regras</a>
+      <a href="cadastro.html">Contato e Cadastro</a>
+      
+    </nav>
+    <div class="hamburger-menu">
+      <i class="fas fa-bars"></i>
+    </div>
+  </header>
+
+  <nav class="mobile-nav">
+    <a href="index.html">Início</a>
+    <a href="ranking.html">Ranking e Regras</a>
+    <a href="cadastro.html">Contato e Cadastro</a>
+    
+  </nav>
+
+  <section class="hero-section">
+    <div class="hero-content">
+      <h2>Bem-vindo ao site do Projeto Live Maps</h2>
+      <p>Construindo um futuro melhor!</p>
+      <a href="cadastro.html" class="btn-primary">Entre em contato ou faça seu cadastro</a>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <div class="container">
+      <h2>Objetivo do portal</h2>
+      <p>Nosso objetivo é conscientizar e mobilizar a população para a preservação do meio ambiente, utilizando a educação e a tecnologia como aliadas na transformação social.
+        <br><br>
+        Por meio de ações reais e colaborativas, buscamos envolver alunos, professores e a comunidade em soluções criativas, viáveis e sustentáveis, capazes de reduzir a poluição e gerar impactos positivos para a sociedade.
+        <br><br>
+        Mais do que informar, o portal inspira atitudes responsáveis e transformadoras, reforçando o papel da escola e da comunidade como agentes ativos na construção de um futuro equilibrado e sustentável.</p>
+    </div>
+  </section>
+
+  <!--carrossel-->
+  <!--possivel adicional ou mudança de imagens mais correspondentes com o projeto\site-->
+    <section class="carrossel">
+  <h2>Galeria do Projeto</h2>
+  <div class="carrossel-container">
+    <button class="prev" onclick="mudarImagem(-1)">&#10094;</button>
+    <img id="imagemCarrossel" src="imagens/foto1.jpg" alt="Imagem do projeto">
+    <button class="next" onclick="mudarImagem(1)">&#10095;</button>
+  </div>
+  <p class="carousel-caption" >Ações do Projeto Live Maps</p>
+</section>
+
+  <footer>
+    <p>&copy; 2025 Colégio Inêz Vicente Borocz. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
